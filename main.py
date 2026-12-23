@@ -58,10 +58,12 @@ def validate(text):
     missing = [item for item in INGREDIENTS if item not in lowered]
     if missing:
         raise ValueError(f"entry is missing ingredients: {', '.join(missing)}")
+    # Match inflected forms too ("grilled", "toasting"), so a second
+    # cooking verb cannot sneak in disguised as an adjective.
     verbs = [
         verb
         for verb in COOKING_VERBS
-        if re.search(rf"\b{re.escape(verb)}\b", lowered)
+        if re.search(rf"\b{re.escape(verb)}(?:e|ed|es|ing|s)?\b", lowered)
     ]
     if len(verbs) != 1:
         raise ValueError(
