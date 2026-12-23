@@ -28,6 +28,15 @@ funny or surprising. The entry (`entry.txt`, 156/160 characters):
   The joke is specific enough to visualize instantly, which is what makes
   a single line memorable.
 
+## Character budget
+
+The line uses 156 of the 160 allowed characters. The spare four are
+deliberate headroom, not waste: every extra adjective tried in drafting
+("smoky", "gooey", "midnight") either repeated a flavour already named
+or blunted the raccoon punchline, so the budget went to specific
+ingredients — double cheddar, crispy bacon, hot honey — instead of
+decoration.
+
 ## What's here
 
 - `entry.txt` — the entry itself: one line, 156 characters.
